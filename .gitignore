@@ -1,0 +1,27 @@
+# Nextflow
+work/
+pipeline/work/
+.nextflow*
+.nextflow.log*
+
+# Results (optional, keep if large)
+results/*
+
+# Logs
+logs/
+
+# System files
+*.swp
+*.tmp
+.DS_Store
+
+# Conda / env
+.env
+.conda/
+
+# Python (if any scripts later)
+__pycache__/
+*.pyc
+
+data/
+work/
